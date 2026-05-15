@@ -2,6 +2,10 @@ using UnityEngine;
 
 public class FirstPersonController : MonoBehaviour
 {
+    [Header("Control State")]
+    public bool canMove = true;
+    public bool canLook = true;
+
     [Header("Movement")]
     public float walkSpeed = 4f;
     public float runSpeed = 7f;
@@ -36,9 +40,16 @@ public class FirstPersonController : MonoBehaviour
 
     private void Update()
     {
-        HandleCrouch();
-        MovePlayer();
-        LookAround();
+        if (canMove)
+        {
+            HandleCrouch();
+            MovePlayer();
+        }
+
+        if (canLook)
+        {
+            LookAround();
+        }
     }
 
     private void HandleCrouch()
@@ -112,5 +123,25 @@ public class FirstPersonController : MonoBehaviour
 
         cameraTransform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
         transform.Rotate(Vector3.up * mouseX);
+    }
+
+    public void LockMovement()
+    {
+        canMove = false;
+    }
+
+    public void UnlockMovement()
+    {
+        canMove = true;
+    }
+
+    public void LockLook()
+    {
+        canLook = false;
+    }
+
+    public void UnlockLook()
+    {
+        canLook = true;
     }
 }
