@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\UI\\CrosshairUI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\UI\\CrosshairUI.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\CardboardBedItem.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Interaction\\CardboardBedItem.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
@@ -22,24 +30,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CardboardBedItem.cs",
-              "DocumentMoniker": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
-              "ToolTip": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAUwHwAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "CrosshairUI.cs",
+              "DocumentMoniker": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\UI\\CrosshairUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\CrosshairUI.cs",
+              "ToolTip": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\UI\\CrosshairUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\CrosshairUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T12:40:15.515Z",
+              "WhenOpened": "2026-05-19T10:53:47.114Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "InteractionChoiceManager.cs",
+              "DocumentMoniker": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "ToolTip": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:15:56.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "SeatInteraction.cs",
               "DocumentMoniker": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\SeatInteraction.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\SeatInteraction.cs",
@@ -47,12 +68,11 @@
               "RelativeToolTip": "Assets\\Scripts\\Interaction\\SeatInteraction.cs",
               "ViewState": "AgIAAF4AAAAAAAAAAAAUwGEAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T12:27:44.46Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T12:27:44.46Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "FirstPersonController.cs",
               "DocumentMoniker": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Player\\FirstPersonController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\FirstPersonController.cs",
@@ -60,7 +80,19 @@
               "RelativeToolTip": "Assets\\Scripts\\Player\\FirstPersonController.cs",
               "ViewState": "AgIAAHEAAAAAAAAAAAAUwJIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T12:25:15.91Z",
+              "WhenOpened": "2026-05-15T12:25:15.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CardboardBedItem.cs",
+              "DocumentMoniker": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
+              "ToolTip": "D:\\Game\\Don-t-Let-Evil-Larry-Lick-Your-Toes\\Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interaction\\CardboardBedItem.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwEIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:06:33.578Z",
               "EditorCaption": ""
             }
           ]

@@ -38,32 +38,86 @@ public class CardboardBedItem : HoldableItem
 
     public override void Interact()
     {
+        if (isLyingDown)
+        {
+            return;
+        }
+
         if (!isPlaced)
         {
-            if (PlayerHand.Instance == null)
-            {
-                Debug.LogWarning("PlayerHand not found.");
-                return;
-            }
+            PickUpCardboard();
+            return;
+        }
 
-            PlayerHand.Instance.PickUpItem(this);
-        }
-        else
-        {
-            LieDown();
-        }
+        ShowCardboardChoices();
     }
 
     public override void PlaceItem()
     {
         isPlaced = true;
-        Debug.Log("Cardboard has been placed. Player can now lie down.");
+        isLyingDown = false;
+
+        Debug.Log("Cardboard placed.");
+    }
+
+    private void ShowCardboardChoices()
+    {
+        if (InteractionChoiceManager.Instance == null)
+        {
+            Debug.LogWarning("InteractionChoiceManager not found.");
+            return;
+        }
+
+        InteractionChoiceManager.Instance.ShowChoice(
+            "Cardboard",
+            "Lie down",
+            "Fold and pick up",
+            LieDown,
+            FoldAndPickUp
+        );
+    }
+
+    private void PickUpCardboard()
+    {
+        if (PlayerHand.Instance == null)
+        {
+            Debug.LogWarning("PlayerHand not found.");
+            return;
+        }
+
+        if (PlayerHand.Instance.heldItem != null)
+        {
+            Debug.Log("Player is already holding an item.");
+            return;
+        }
+
+        PlayerHand.Instance.PickUpItem(this);
+        Debug.Log("Picked up cardboard.");
+    }
+
+    private void FoldAndPickUp()
+    {
+        if (PlayerHand.Instance == null)
+        {
+            Debug.LogWarning("PlayerHand not found.");
+            return;
+        }
+
+        if (PlayerHand.Instance.heldItem != null)
+        {
+            Debug.Log("Player is already holding an item.");
+            return;
+        }
+
+        isPlaced = false;
+        isLyingDown = false;
+
+        PlayerHand.Instance.PickUpItem(this);
+        Debug.Log("Folded and picked up cardboard.");
     }
 
     private void LieDown()
     {
-        if (isLyingDown) return;
-
         if (liePoint == null)
         {
             Debug.LogWarning("LiePoint is missing.");
@@ -105,12 +159,15 @@ public class CardboardBedItem : HoldableItem
 
         isLyingDown = true;
 
-        Debug.Log("Player is lying down on the cardboard.");
+        Debug.Log("Player is lying down.");
     }
 
     private void StandUp()
     {
-        if (playerTransform == null || playerController == null) return;
+        if (playerTransform == null || playerController == null)
+        {
+            return;
+        }
 
         CharacterController characterController = playerTransform.GetComponent<CharacterController>();
 
@@ -132,6 +189,6 @@ public class CardboardBedItem : HoldableItem
 
         isLyingDown = false;
 
-        Debug.Log("Player stood up from the cardboard.");
+        Debug.Log("Player stood up.");
     }
 }
