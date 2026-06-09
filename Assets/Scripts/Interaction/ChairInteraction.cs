@@ -1,8 +1,12 @@
 using UnityEngine;
 
-public class CardboardBedItem : HoldableItem
+public class ChairInteraction : InteractableObject
 {
-    [Header("Cardboard Bed")]
+    [Header("Chair Info")]
+    public string chairName = "Chair";
+
+    [Header("Points")]
+    public Transform sitPoint;
     public Transform liePoint;
 
     [Header("Player")]
@@ -10,27 +14,19 @@ public class CardboardBedItem : HoldableItem
     public Transform playerTransform;
 
     [Header("State")]
-    public bool isPlaced = false;
-    public bool isLyingDown = false;
+    public bool isUsingChair = false;
 
     private Vector3 previousPosition;
     private Quaternion previousRotation;
 
-    protected override void Start()
+    protected void Start()
     {
-        base.Start();
-
-        itemName = "Cardboard";
-        interactName = itemName;
-
-        canUse = false;
-        canPlace = true;
-        destroyAfterUse = false;
+        interactName = chairName;
     }
 
     private void Update()
     {
-        if (isLyingDown && Input.GetKeyDown(KeyCode.Space))
+        if (isUsingChair && Input.GetKeyDown(KeyCode.Space))
         {
             StandUp();
         }
@@ -38,29 +34,15 @@ public class CardboardBedItem : HoldableItem
 
     public override void Interact()
     {
-        if (isLyingDown)
+        if (isUsingChair)
         {
             return;
         }
 
-        if (!isPlaced)
-        {
-            PickUpCardboard();
-            return;
-        }
-
-        ShowCardboardChoices();
+        ShowChairChoices();
     }
 
-    public override void PlaceItem()
-    {
-        isPlaced = true;
-        isLyingDown = false;
-
-        Debug.Log("Cardboard placed.");
-    }
-
-    private void ShowCardboardChoices()
+    private void ShowChairChoices()
     {
         if (InteractionChoiceManager.Instance == null)
         {
@@ -69,51 +51,24 @@ public class CardboardBedItem : HoldableItem
         }
 
         InteractionChoiceManager.Instance.ShowChoice(
-            "Cardboard",
-            "Lie down",
-            "Fold and pick up",
-            LieDown,
-            FoldAndPickUp
+            chairName,
+            "Sit",
+            "Lie Down",
+            SitDown,
+            LieDown
         );
     }
 
-    private void PickUpCardboard()
+    private void SitDown()
     {
-        if (PlayerHand.Instance == null)
+        if (sitPoint == null)
         {
-            Debug.LogWarning("PlayerHand not found.");
+            Debug.LogWarning("SitPoint is missing.");
             return;
         }
 
-        if (PlayerHand.Instance.heldItem != null)
-        {
-            Debug.Log("Player is already holding an item.");
-            return;
-        }
-
-        PlayerHand.Instance.PickUpItem(this);
-        Debug.Log("Picked up cardboard.");
-    }
-
-    private void FoldAndPickUp()
-    {
-        if (PlayerHand.Instance == null)
-        {
-            Debug.LogWarning("PlayerHand not found.");
-            return;
-        }
-
-        if (PlayerHand.Instance.heldItem != null)
-        {
-            Debug.Log("Player is already holding an item.");
-            return;
-        }
-
-        isPlaced = false;
-        isLyingDown = false;
-
-        PlayerHand.Instance.PickUpItem(this);
-        Debug.Log("Folded and picked up cardboard.");
+        MovePlayerToPoint(sitPoint);
+        Debug.Log("Player sat on " + chairName);
     }
 
     private void LieDown()
@@ -124,6 +79,12 @@ public class CardboardBedItem : HoldableItem
             return;
         }
 
+        MovePlayerToPoint(liePoint);
+        Debug.Log("Player lay down on " + chairName);
+    }
+
+    private void MovePlayerToPoint(Transform targetPoint)
+    {
         if (playerTransform == null)
         {
             Debug.LogWarning("Player Transform is missing.");
@@ -146,8 +107,8 @@ public class CardboardBedItem : HoldableItem
             characterController.enabled = false;
         }
 
-        playerTransform.position = liePoint.position;
-        playerTransform.rotation = liePoint.rotation;
+        playerTransform.position = targetPoint.position;
+        playerTransform.rotation = targetPoint.rotation;
 
         if (characterController != null)
         {
@@ -157,9 +118,7 @@ public class CardboardBedItem : HoldableItem
         playerController.canMove = false;
         playerController.canLook = true;
 
-        isLyingDown = true;
-
-        Debug.Log("Player is lying down.");
+        isUsingChair = true;
     }
 
     private void StandUp()
@@ -187,8 +146,8 @@ public class CardboardBedItem : HoldableItem
         playerController.canMove = true;
         playerController.canLook = true;
 
-        isLyingDown = false;
+        isUsingChair = false;
 
-        Debug.Log("Player stood up.");
+        Debug.Log("Player stood up from " + chairName);
     }
 }

@@ -3,6 +3,30 @@
   "WorkspaceRootPath": "D:\\Game\\EvilLarry_Main\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\CatInteraction.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Interaction\\CatInteraction.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Player\\PlayerWallet.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player\\PlayerWallet.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\VendingMachineInteraction.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Interaction\\VendingMachineInteraction.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Editer\\SetupChairInteractions.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Editer\\SetupChairInteractions.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\ChairInteraction.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Interaction\\ChairInteraction.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Editer\\RemoveMeshColliderFromChildren.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Editer\\RemoveMeshColliderFromChildren.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
@@ -13,6 +37,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Assets\\Editer\\AddBoxColliderToChildren.cs||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Editer\\AddBoxColliderToChildren.cs||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Game\\EvilLarry_Main\\Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,6 +59,80 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CatInteraction.cs",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\CatInteraction.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\CatInteraction.cs",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\CatInteraction.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interaction\\CatInteraction.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAgwDgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:49:34.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Lit.shader",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-25T07:32:44.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VendingMachineInteraction.cs",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\VendingMachineInteraction.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\VendingMachineInteraction.cs",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\VendingMachineInteraction.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interaction\\VendingMachineInteraction.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAcwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:12:46.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerWallet.cs",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Player\\PlayerWallet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerWallet.cs",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Player\\PlayerWallet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerWallet.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:11:43.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SetupChairInteractions.cs",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Editer\\SetupChairInteractions.cs",
+              "RelativeDocumentMoniker": "Assets\\Editer\\SetupChairInteractions.cs",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Assets\\Editer\\SetupChairInteractions.cs",
+              "RelativeToolTip": "Assets\\Editer\\SetupChairInteractions.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwFUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T06:21:24.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChairInteraction.cs",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\ChairInteraction.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\ChairInteraction.cs",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\ChairInteraction.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interaction\\ChairInteraction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T06:13:20.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "RemoveMeshColliderFromChildren.cs",
               "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Editer\\RemoveMeshColliderFromChildren.cs",
               "RelativeDocumentMoniker": "Assets\\Editer\\RemoveMeshColliderFromChildren.cs",
@@ -34,12 +140,11 @@
               "RelativeToolTip": "Assets\\Editer\\RemoveMeshColliderFromChildren.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T12:43:47.38Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-21T12:43:47.38Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "AddMeshColliderToChildren.cs",
               "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Editer\\AddMeshColliderToChildren.cs",
               "RelativeDocumentMoniker": "Assets\\Editer\\AddMeshColliderToChildren.cs",
@@ -47,12 +152,11 @@
               "RelativeToolTip": "Assets\\Editer\\AddMeshColliderToChildren.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAwwDkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T12:24:30.229Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-21T12:24:30.229Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "AddBoxColliderToChildren.cs",
               "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Editer\\AddBoxColliderToChildren.cs",
               "RelativeDocumentMoniker": "Assets\\Editer\\AddBoxColliderToChildren.cs",
@@ -60,7 +164,31 @@
               "RelativeToolTip": "Assets\\Editer\\AddBoxColliderToChildren.cs",
               "ViewState": "AgIAACkAAAAAAAAAAAAwwD0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T12:09:16.127Z",
+              "WhenOpened": "2026-05-21T12:09:16.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InteractionChoiceManager.cs",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Interaction\\InteractionChoiceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T06:12:36.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Lit.shader",
+              "DocumentMoniker": "D:\\Game\\EvilLarry_Main\\Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "ToolTip": "D:\\Game\\EvilLarry_Main\\Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@14.0.12\\Shaders\\Lit.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-27T00:56:52.538Z",
               "EditorCaption": ""
             }
           ]
